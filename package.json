@@ -1,0 +1,47 @@
+{
+  "name": "thejobsapi",
+  "version": "0.3.0",
+  "description": "Official Node.js client for The Jobs API. Search job postings, look up employers and sync new, updated and closed jobs in the US, Canada, UK, Australia and Germany.",
+  "keywords": [
+    "thejobsapi",
+    "jobs-api",
+    "job-search",
+    "job-postings",
+    "job-board",
+    "hiring-data",
+    "ats"
+  ],
+  "author": "The Jobs API",
+  "license": "MIT",
+  "homepage": "https://thejobsapi.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thejobsapi/thejobsapi-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thejobsapi/thejobsapi-js/issues"
+  },
+  "main": "./index.js",
+  "type": "commonjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
